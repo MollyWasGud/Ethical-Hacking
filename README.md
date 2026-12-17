@@ -16,6 +16,7 @@ Each write-up follows a feature from its expected behaviour through to the secur
 | --- | --- |
 | [Lab Write-ups](Lab-Writeup/) | One Markdown report per completed lab, with a findings index and references |
 | [Lab 6 images](Lab-Writeup/images/Lab-6/) | Eight sanitised screenshots used in the assessment |
+| [Lab 7 images](Lab-Writeup/images/Lab-7/) | Nine sanitised screenshots used in the assessment |
 | [Security policy](SECURITY.md) | Responsible use and guidance for reporting accidental disclosures |
 
 ## 🧪 Lab Write-ups
@@ -23,6 +24,7 @@ Each write-up follows a feature from its expected behaviour through to the secur
 | Lab | Assessment | Focus |
 | --- | --- | --- |
 | Lab 6 | [Web Penetration Testing (Part 1)](Lab-Writeup/Lab-6-Web-Penetration-Testing-Part-1.md) | Manual assessment of a training portal, evidence interpretation and server-side remediation |
+| Lab 7 | [Web Penetration Testing (Part 2)](Lab-Writeup/Lab-7-Web-Penetration-Testing-Part-2.md) | Reflected and stored XSS, directory listing, broken access control, insecure file upload, path traversal and Boolean-based SQL injection |
 
 The [findings table](Lab-Writeup/Lab-6-Web-Penetration-Testing-Part-1.md#summary-of-findings) links to eight areas of assessment.
 
