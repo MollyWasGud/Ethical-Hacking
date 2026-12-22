@@ -1,4 +1,4 @@
-# 📱 Lab 8 – NorthBank Android security
+# Lab 08 - Mobile Application Penetration Testing (Android)
 
 **Muhammad Mudabbir bin Shahren** · UniKL · IKB31603 Ethical Hacking
 
