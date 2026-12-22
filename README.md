@@ -27,10 +27,6 @@ I'm [@MollyWasGud](https://github.com/MollyWasGud), a cybersecurity undergraduat
 | [JADX](Tools/JADX.md) | Android package structure and decompiled code |
 | [Android Debug Bridge (ADB)](Tools/ADB.md) | Android diagnostic logs and event timing |
 
-## 📝 How I Report Findings
-
-In [Lab 06](Lab-Writeup/Lab-6-Web-Penetration-Testing-Part-1.md#summary-of-findings), checkout showed two totals for the same registration. I could document the price difference, but I had no payment record to show which amount, if any, was charged. I recommended calculating the price on the server.
-
 ## 🔗 Related Projects
 
 - [WebGuard Audit](https://github.com/MollyWasGud/WebGuard-Audit) · A Python tool for checking web server and TLS configurations against security policies.
